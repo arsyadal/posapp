@@ -1,0 +1,14 @@
+# Copy file ini ke .env.local dan isi dengan credentials Supabase Anda
+
+# Supabase (WAJIB - dapatkan dari https://supabase.com/dashboard)
+NEXT_PUBLIC_SUPABASE_URL=https://your-project-id.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key-here
+SUPABASE_SERVICE_ROLE_KEY=your-service-role-key-here
+
+# Midtrans (OPSIONAL - untuk payment gateway)
+NEXT_PUBLIC_MIDTRANS_CLIENT_KEY=your-midtrans-client-key
+MIDTRANS_SERVER_KEY=your-midtrans-server-key
+MIDTRANS_IS_PRODUCTION=false
+
+# App
+NEXT_PUBLIC_APP_URL=http://localhost:3000
